@@ -1,14 +1,12 @@
-Hey there! 👨‍💻
+## Hey, I'm Feras 👋
 
-I'm Feras, a software developer and maker from Morocco. I enjoy building software, exploring cybersecurity, optimizing systems, and creating practical projects that combine programming with real-world problem solving. If an idea pops into my head, chances are I’ll script it and ship it. My main tech stack is Python, Java, and C++, frequently working within Kali Linux and Linux Mint environments to test network security and automate workflows. I’ve built a variety of public repositories focused on performance and security, including tools for network analysis and Windows system optimization. When I'm not coding, I'm documenting my tech journey and internet mysteries for my community.
+I'm from Morocco and I'm interested in programming, Linux, and cybersecurity, mainly offensive security.
 
-Fun Facts:
+I mostly work with Python and have some experience with Java and C++. I currently use Ubuntu as my main OS.
 
-  I program software that turns slow PCs into supercomputers.
+I like making small tools, experimenting with different technologies, and working on projects whenever I have an interesting idea. Most of my projects are open source.
 
-  I spend my time "OS hopping" to find the perfect development environment.
-
-  My favorite animal is the fox.
+I'm still learning and improving as I go.
 
   [![YouTube](https://img.shields.io/badge/YouTube-%40windev-red?style=for-the-badge&logo=youtube)](https://youtube.com/@windevx)
 [![Discord](https://img.shields.io/badge/Discord-windevx-7289da?style=for-the-badge&logo=discord)](https://discord.com/)
